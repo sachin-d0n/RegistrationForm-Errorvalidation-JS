@@ -1,0 +1,46 @@
+body{
+    background: linear-gradient(rgb(100, 12, 100),blue);
+    background-attachment: fixed;
+}
+#form{
+  width:400px;
+  background-color: aliceblue;
+  border-radius:7px;
+  padding:20px;
+  margin:100px auto;
+}
+h1{
+  color:rgb(165, 21, 21);
+  text-align:center;
+}
+.inputgroup{
+  display:flex;
+  flex-direction:column;
+  padding:5px;
+}
+.inputgroup label{
+ color:blue;
+ font-weight:bold;
+
+}
+.inputgroup input{
+  padding:6px;
+  border-radius:5px;
+}
+button{
+  background-color: red;
+  color:white;
+  width:100%;
+  padding:8px;
+  border-radius: 5px;
+  margin-top:5px;
+}
+.inputgroup .error{
+  color:red;
+}
+.inputgroup.error input{
+  border:2px solid red;
+}
+.inputgroup.success input{
+  border:2px solid green;
+}
